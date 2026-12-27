@@ -1,8 +1,10 @@
 # Beş Ada
 
+Yayınlayan: Mert Dündar
+
 Halis, Talha, Berkant, Mert ve Tuğçe'nin ortak interaktif CV'si (Unity 6, WebGL). Ziyaretçi gemiyi sürer, devleri yener, adaları denizden çıkarır ve CV'leri okur.
 
-**Oyna:** https://caspe00.github.io/5-ada/ (bilgisayarda, klavye ve fareyle)
+**Oyna:** https://mertdndr10.github.io/5-ada/ (bilgisayarda, klavye ve fareyle)
 
 ## Ekip
 
